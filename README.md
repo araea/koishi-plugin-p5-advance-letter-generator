@@ -13,7 +13,7 @@ npm i koishi-plugin-p5-advance-letter-generator
 
 启用插件，并安装 `puppeteer` 服务。自定义字体放入 `data/p5-advance-letter-generator/fonts/`，文件名（去掉扩展名）即字体族名，同名覆盖内置字体。
 
-## 快速使用
+## 使用
 
 发送 `p5letter.生成预告信 怪盗团出击` 生成一张预告信，文本中的 `/` 表示换行；改用 `p5letter.生成UI` 生成 UI 风格图片。
 
@@ -27,18 +27,12 @@ npm i koishi-plugin-p5-advance-letter-generator
 
 ## 配置
 
-| 配置项 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `imageType` | `png` / `jpeg` / `webp` | `png` | 生成的图片格式 |
-| `fonts` | string[] | `['微软雅黑', '微软雅黑 Bold', '黑体', '新宋体', '华文琥珀']` | 随机取用的字体族 |
-| `canvasWidth` | number | `1770` | 默认画布宽度（像素），最小 64 |
-| `canvasHeight` | number | `1300` | 默认画布高度（像素），最小 64 |
+见[配置项](docs/config.md)。
 
 ## 限制 / 风险
 
-需要 `puppeteer` 服务，渲染失败时回退为纯文本。
+渲染失败时回退为纯文本。
 
 ## 链接
 
-- [设计系统](DESIGN_SYSTEM.md)
 - [MIT](LICENSE-MIT) / [Apache-2.0](LICENSE-APACHE)
